@@ -12,9 +12,6 @@
   GET /abiabstimmung/studentmanagement/
 ```
 
-| Parameter | Type     | Description                |
-| :-------- | :------- | :------------------------- |
-| `api_key` | `string` | **Required**. Your API key |
 
 ### Get all students
 
